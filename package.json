@@ -1,0 +1,10 @@
+{
+  "name": "epictours-sitemap-dashboard",
+  "version": "1.0.0",
+  "description": "EpicTours Interactive Sitemap Dashboard",
+  "main": "index.html",
+  "scripts": {
+    "dev": "http-server -p 3000",
+    "build": "echo 'Static site - no build needed'"
+  }
+}
